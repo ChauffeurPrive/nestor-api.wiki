@@ -1,5 +1,3 @@
-Welcome to the nestor-api wiki!
-
 # Create a app repo 
 On your personal GitHub account, create a fake repo representing an app, for example `nestor-app-1`.
 
