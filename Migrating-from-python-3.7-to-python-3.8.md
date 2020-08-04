@@ -1,5 +1,3 @@
-# How to migrate from python 3.7 to python 3.8
-
 This guide assumes that:
  
 - You use brew for managing pyenv
